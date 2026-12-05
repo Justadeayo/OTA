@@ -1,18 +1,54 @@
-DerpFest 17 STABLE | OFFICIAL
-Build Date : 06-11-2026
+DerpFest 17 STABLE | UNOFFICIAL
+Build Date : 05-12-2026
 Device : Redmi Note 7 Pro [ violet ]
 By ~ @Justus26
 
 Changes : 
-[ 06-11-2026 ]
-- Blur Dynamic Bar cards with the surface blur
-- Add GPU model spoof hooks in GLES and Vulkan
-- DynamicIsland: Open alarm, stopwatch, and screen record in the dynamic bar cards"
-- DerpLauncher: Apply drawer opacity to the taskbar all-apps scrim
-- Brightness Control on Status bar Stable
-- Custom Font fixed
-- Switched to Oneplus-Dolby for now
-- Synced with Sources
+[ 05-12-2026 ]
+ROM CHANGES
 
+Quick settings and shade
+- Quick pulldown is back with the new shade and matches the legacy look.
+- The brightness slider follows the display you pull the shade down on.
+- Internet speed indicator moved out of the tuner, so it's a standard option.
+- Pure black mode now paints the shade and volume panel black when blur is off.
+- Media player shows album art behind the quick settings media panel, with a softer backdrop and a slower fade.
+- Lyrics no longer flash when a track changes.
+
+Dynamic Island
+- New in-call card with call controls. Tap it to open when a call starts.
+- App live updates appear in the island, and multiple activities stack.
+- Improved chips and layout. Some status bar icons are hidden when the island shows the same info.
+- Notifications stay on the island until removed. A notification leak is fixed.
+- Double-tapping to sleep now locks the device.
+
+Settings
+- Per-app list restyled to Material 3 Expressive.
+- Notification summaries can use an on-device model.
+- The About phone header opens the changelog.
+- Heads-up notification settings have their own page.
+- Haptic feedback on the auto-brightness button.
+
+Fonts and theming
+- Custom fonts load correctly in apps that start pre-loaded.
+- Added PUI app-lock and platform logo icons, and an updated OOS icon pack.
+
+Performance
+- Smoother scrolling: frame pacing is enabled and the GPU idles more efficiently.
+- Faster touch response, with lower latency for input and graphics.
+- Better battery use: CPU frequency tuning and a smaller frequency headroom.
+- Camera video processing updated for this chipset.
+- Graphics driver stability fixes, including a memory-reclaim issue and a crash with zero-sized display planes.
+
+DEVICE CHANGES
+
+- USB OTG host mode is fixed.
+- Switched to Lunaris Dolby Atmos.
+- DerpFest default boot animation.
+- Graphics and display firmware updated.
+- Updated MIUI Camera
+
+CAUTION
+- Don't try to tamper or tweak the camera too much or toggling every setting, it can nuke the MIUI camera and you'll have to download and keep using a third party app. So just use it the way it is.
 
 NOTE : Make sure to join DerpFest Violet chat instead of spamming your skill issues at violet global chat :)
