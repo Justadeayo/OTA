@@ -1,54 +1,34 @@
 DerpFest 17 STABLE | UNOFFICIAL
-Build Date : 05-12-2026
+Build Date : 30-12-2026
 Device : Redmi Note 7 Pro [ violet ]
 By ~ @Justus26
 
 Changes : 
-[ 05-12-2026 ]
+[ 30-12-2026 ]
+
+================
 ROM CHANGES
+================
+• Settings and customisation
+- December 2026 Sec Patch
+- Battery usage resets reliably when the battery reaches 100%.
+- Fixed the lockscreen quick settings toggle.
+- Nine more screen-off animations.
+- New Dynamic Island status glow switch.
 
-Quick settings and shade
-- Quick pulldown is back with the new shade and matches the legacy look.
-- The brightness slider follows the display you pull the shade down on.
-- Internet speed indicator moved out of the tuner, so it's a standard option.
-- Pure black mode now paints the shade and volume panel black when blur is off.
-- Media player shows album art behind the quick settings media panel, with a softer backdrop and a slower fade.
-- Lyrics no longer flash when a track changes.
-
-Dynamic Island
-- New in-call card with call controls. Tap it to open when a call starts.
-- App live updates appear in the island, and multiple activities stack.
-- Improved chips and layout. Some status bar icons are hidden when the island shows the same info.
-- Notifications stay on the island until removed. A notification leak is fixed.
-- Double-tapping to sleep now locks the device.
-
-Settings
-- Per-app list restyled to Material 3 Expressive.
-- Notification summaries can use an on-device model.
-- The About phone header opens the changelog.
-- Heads-up notification settings have their own page.
-- Haptic feedback on the auto-brightness button.
-
-Fonts and theming
-- Custom fonts load correctly in apps that start pre-loaded.
-- Added PUI app-lock and platform logo icons, and an updated OOS icon pack.
-
-Performance
-- Smoother scrolling: frame pacing is enabled and the GPU idles more efficiently.
-- Faster touch response, with lower latency for input and graphics.
-- Better battery use: CPU frequency tuning and a smaller frequency headroom.
-- Camera video processing updated for this chipset.
-- Graphics driver stability fixes, including a memory-reclaim issue and a crash with zero-sized display planes.
-
+==================
 DEVICE CHANGES
+==================
+• Camera 
+- Revert to old MIUI Camera for stability
 
-- USB OTG host mode is fixed.
-- Switched to Lunaris Dolby Atmos.
-- DerpFest default boot animation.
-- Graphics and display firmware updated.
-- Updated MIUI Camera
+• Audio and haptics
+- Dolby Atmos now follows the active media output, so it switches correctly when you change audio devices.
+- Bluetooth audio stack fixed for better compatibility. (calls and alarm now rings in connected Bluetooth audio device.)
+- Vibration uses new haptic effect mapping and emulated amplitude control.
 
-CAUTION
-- Don't try to tamper or tweak the camera too much or toggling every setting, it can nuke the MIUI camera and you'll have to download and keep using a third party app. So just use it the way it is.
+# A lot of fixes from ROM, DEVICE & KERNEL side for improved optimisation.
 
-NOTE : Make sure to join DerpFest Violet chat instead of spamming your skill issues at violet global chat :)
+NOTE : 
+- Facing QS lag/ UI shutter?? Turn off blur for better performance.
+- Make sure to join DerpFest Violet chat instead of spamming your skill issues at violet global chat :)
